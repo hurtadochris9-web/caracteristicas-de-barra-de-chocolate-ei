@@ -1,0 +1,156 @@
+{
+  "rows": 2224,
+  "cols_raw": 21,
+  "unnamed_cols": [
+    "Unnamed: 0"
+  ],
+  "cols_data": 20,
+  "dtypes": {
+    "ref": "int64",
+    "company": "str",
+    "company_location": "str",
+    "review_date": "int64",
+    "country_of_bean_origin": "str",
+    "specific_bean_origin_or_bar_name": "str",
+    "cocoa_percent": "float64",
+    "rating": "float64",
+    "counts_of_ingredients": "int64",
+    "beans": "str",
+    "cocoa_butter": "str",
+    "vanilla": "str",
+    "lecithin": "str",
+    "salt": "str",
+    "sugar": "str",
+    "sweetener_without_sugar": "str",
+    "first_taste": "str",
+    "second_taste": "str",
+    "third_taste": "str",
+    "fourth_taste": "str"
+  },
+  "null_counts": {
+    "ref": 0,
+    "company": 0,
+    "company_location": 0,
+    "review_date": 0,
+    "country_of_bean_origin": 0,
+    "specific_bean_origin_or_bar_name": 0,
+    "cocoa_percent": 0,
+    "rating": 0,
+    "counts_of_ingredients": 0,
+    "beans": 0,
+    "cocoa_butter": 0,
+    "vanilla": 0,
+    "lecithin": 0,
+    "salt": 0,
+    "sugar": 0,
+    "sweetener_without_sugar": 0,
+    "first_taste": 0,
+    "second_taste": 77,
+    "third_taste": 620,
+    "fourth_taste": 1982
+  },
+  "empty_string_counts": {
+    "company": 0,
+    "company_location": 0,
+    "country_of_bean_origin": 0,
+    "specific_bean_origin_or_bar_name": 0,
+    "beans": 0,
+    "cocoa_butter": 0,
+    "vanilla": 0,
+    "lecithin": 0,
+    "salt": 0,
+    "sugar": 0,
+    "sweetener_without_sugar": 0,
+    "first_taste": 0,
+    "second_taste": 0,
+    "third_taste": 0,
+    "fourth_taste": 0
+  },
+  "exact_duplicates": 0,
+  "key_duplicates": 0,
+  "normalized_key_duplicates": 0,
+  "same_bar_different_review_count": 4,
+  "ingredient_count_mismatch": 0,
+  "ingredient_unique_values": {
+    "beans": [
+      "have_bean"
+    ],
+    "cocoa_butter": [
+      "have_cocoa_butter",
+      "have_not_cocoa_butter"
+    ],
+    "vanilla": [
+      "have_not_vanila",
+      "have_vanila"
+    ],
+    "lecithin": [
+      "have_lecithin",
+      "have_not_lecithin"
+    ],
+    "salt": [
+      "have_not_salt",
+      "have_salt"
+    ],
+    "sugar": [
+      "have_not_sugar",
+      "have_sugar"
+    ],
+    "sweetener_without_sugar": [
+      "have_not_sweetener_without_sugar",
+      "have_sweetener_without_sugar"
+    ]
+  },
+  "whitespace_issues": {},
+  "review_date_min": 2006,
+  "review_date_max": 2020,
+  "cocoa_percent_min": 42.0,
+  "cocoa_percent_max": 100.0,
+  "rating_min": 1.0,
+  "rating_max": 4.0,
+  "rating_mean": 3.1986,
+  "rating_median": 3.25,
+  "rating_value_counts": {
+    "1.0": 1,
+    "1.5": 5,
+    "1.75": 1,
+    "2.0": 29,
+    "2.25": 14,
+    "2.5": 149,
+    "2.6": 1,
+    "2.75": 304,
+    "3.0": 471,
+    "3.25": 394,
+    "3.5": 489,
+    "3.75": 265,
+    "4.0": 101
+  },
+  "rating_non_quarter_rows": [
+    {
+      "ref": 2222,
+      "company": "Definite",
+      "company_location": "Dominican republic",
+      "review_date": 2018,
+      "country_of_bean_origin": "Dominican republic",
+      "specific_bean_origin_or_bar_name": "Duarte Province",
+      "cocoa_percent": 70.0,
+      "rating": 2.6,
+      "counts_of_ingredients": 2,
+      "beans": "have_bean",
+      "cocoa_butter": "have_not_cocoa_butter",
+      "vanilla": "have_not_vanila",
+      "lecithin": "have_not_lecithin",
+      "salt": "have_not_salt",
+      "sugar": "have_sugar",
+      "sweetener_without_sugar": "have_not_sweetener_without_sugar",
+      "first_taste": "dirty",
+      "second_taste": "floral",
+      "third_taste": "unrefined",
+      "fourth_taste": NaN
+    }
+  ],
+  "unique_companies": 502,
+  "unique_company_locations": 66,
+  "unique_bean_origins": 62,
+  "unique_tastes_raw_lower": 836,
+  "total_taste_mentions": 6217
+}

@@ -1,0 +1,241 @@
+{
+  "rows_before": 2224,
+  "cols_before": 21,
+  "unnamed_cols_dropped": [
+    "Unnamed: 0"
+  ],
+  "rows_after": 2224,
+  "cols_after": 30,
+  "rows_removed": 0,
+  "exact_duplicates_after": 0,
+  "key_duplicates_after": 0,
+  "ingredient_count_mismatch_after": 0,
+  "company_location_unique_before": 66,
+  "company_location_unique_after": 63,
+  "company_location_rows_standardized": 1159,
+  "bean_origin_unique_before": 62,
+  "bean_origin_unique_after": 56,
+  "bean_origin_rows_standardized": 418,
+  "blend_rows": 140,
+  "bolvia_fixed_rows": 1,
+  "taste_mentions_normalized": 274,
+  "rating_non_quarter_kept": 1,
+  "rating_range_valid": true,
+  "cocoa_range_valid": true,
+  "review_date_range_valid": true,
+  "ingredients_summary": {
+    "beans": {
+      "source_positive_value": "have_bean",
+      "source_unique_values": [
+        "have_bean"
+      ],
+      "count_present": 2224,
+      "pct_present": 100.0
+    },
+    "cocoa_butter": {
+      "source_positive_value": "have_cocoa_butter",
+      "source_unique_values": [
+        "have_cocoa_butter",
+        "have_not_cocoa_butter"
+      ],
+      "count_present": 1535,
+      "pct_present": 69.02
+    },
+    "vanilla": {
+      "source_positive_value": "have_vanila",
+      "source_unique_values": [
+        "have_not_vanila",
+        "have_vanila"
+      ],
+      "count_present": 348,
+      "pct_present": 15.65
+    },
+    "lecithin": {
+      "source_positive_value": "have_lecithin",
+      "source_unique_values": [
+        "have_lecithin",
+        "have_not_lecithin"
+      ],
+      "count_present": 479,
+      "pct_present": 21.54
+    },
+    "salt": {
+      "source_positive_value": "have_salt",
+      "source_unique_values": [
+        "have_not_salt",
+        "have_salt"
+      ],
+      "count_present": 37,
+      "pct_present": 1.66
+    },
+    "sugar": {
+      "source_positive_value": "have_sugar",
+      "source_unique_values": [
+        "have_not_sugar",
+        "have_sugar"
+      ],
+      "count_present": 2142,
+      "pct_present": 96.31
+    },
+    "sweetener_without_sugar": {
+      "source_positive_value": "have_sweetener_without_sugar",
+      "source_unique_values": [
+        "have_not_sweetener_without_sugar",
+        "have_sweetener_without_sugar"
+      ],
+      "count_present": 76,
+      "pct_present": 3.42
+    }
+  },
+  "company_location_map": {
+    "U.S.A": "USA",
+    "U.k.": "UK",
+    "Scotland": "UK",
+    "Wales": "UK",
+    "U.a.e.": "United Arab Emirates",
+    "Costa rica": "Costa Rica",
+    "Czech republic": "Czech Republic",
+    "Dominican republic": "Dominican Republic",
+    "El salvador": "El Salvador",
+    "New zealand": "New Zealand",
+    "Puerto rico": "Puerto Rico",
+    "Sao tome": "Sao Tome & Principe",
+    "Sao tome & principe": "Sao Tome & Principe",
+    "South africa": "South Africa",
+    "South korea": "South Korea",
+    "St. lucia": "St. Lucia",
+    "St.vincent-grenadines": "St. Vincent & Grenadines"
+  },
+  "bean_origin_map": {
+    "Bolvia": "Bolivia",
+    "U.s.a.": "USA",
+    "Costa rica": "Costa Rica",
+    "Dominican republic": "Dominican Republic",
+    "Dr congo": "DR Congo",
+    "El salvador": "El Salvador",
+    "Ivory coast": "Ivory Coast",
+    "Papua new guinea": "Papua New Guinea",
+    "Puerto rico": "Puerto Rico",
+    "Sao tome": "Sao Tome & Principe",
+    "Sao tome & principe": "Sao Tome & Principe",
+    "Principe": "Sao Tome & Principe",
+    "Sierra leone": "Sierra Leone",
+    "Solomon islands": "Solomon Islands",
+    "Sri lanka": "Sri Lanka",
+    "St. lucia": "St. Lucia",
+    "St.vincent-grenadines": "St. Vincent & Grenadines",
+    "Sulawesi": "Indonesia",
+    "Sumatra": "Indonesia",
+    "Tobago": "Trinidad & Tobago",
+    "Trinidad": "Trinidad & Tobago",
+    "Blend": "Blend"
+  },
+  "taste_normalization_map": {
+    "smokey": "smoky",
+    "smoke": "smoky",
+    "choco": "chocolate",
+    "chocolaty": "chocolate",
+    "chocolatey": "chocolate",
+    "fruity": "fruit",
+    "spice": "spicy",
+    "sliglty dry": "slightly dry",
+    "sublte strawberry": "subtle strawberry",
+    "alkalyzed notes": "alkalized notes",
+    "nut": "nutty",
+    "nuts": "nutty",
+    "roast": "roasty",
+    "roasted": "roasty",
+    "cream": "creamy",
+    "earth": "earthy",
+    "wood": "woody",
+    "grass": "grassy",
+    "acid": "acidic",
+    "mild choco": "mild chocolate",
+    "dark choco": "dark chocolate",
+    "rich choco": "rich chocolate",
+    "sweetness": "sweet",
+    "vanilla note": "vanilla"
+  },
+  "same_bar_different_review_rows": [
+    {
+      "ref": 1912,
+      "review_date": 2016,
+      "company": "Friis Holm",
+      "country_of_bean_origin": "Nicaragua",
+      "specific_bean_origin_or_bar_name": "Rugoso, Bad Fermentation",
+      "cocoa_percent": 70.0,
+      "rating": 3.5,
+      "first_taste": "vegetal"
+    },
+    {
+      "ref": 2130,
+      "review_date": 2018,
+      "company": "Friis Holm",
+      "country_of_bean_origin": "Nicaragua",
+      "specific_bean_origin_or_bar_name": "Rugoso, Bad Fermentation",
+      "cocoa_percent": 70.0,
+      "rating": 4.0,
+      "first_taste": "banana"
+    },
+    {
+      "ref": 825,
+      "review_date": 2012,
+      "company": "Millcreek Cacao Roasters",
+      "country_of_bean_origin": "Ecuador",
+      "specific_bean_origin_or_bar_name": "Ecuador",
+      "cocoa_percent": 70.0,
+      "rating": 3.5,
+      "first_taste": "wine"
+    },
+    {
+      "ref": 1073,
+      "review_date": 2013,
+      "company": "Millcreek Cacao Roasters",
+      "country_of_bean_origin": "Ecuador",
+      "specific_bean_origin_or_bar_name": "Ecuador",
+      "cocoa_percent": 70.0,
+      "rating": 2.5,
+      "first_taste": "unrefined"
+    },
+    {
+      "ref": 2318,
+      "review_date": 2019,
+      "company": "Pralus",
+      "country_of_bean_origin": "Papua new guinea",
+      "specific_bean_origin_or_bar_name": "Papouasie",
+      "cocoa_percent": 75.0,
+      "rating": 3.0,
+      "first_taste": "smoke"
+    },
+    {
+      "ref": 2406,
+      "review_date": 2019,
+      "company": "Pralus",
+      "country_of_bean_origin": "Papua new guinea",
+      "specific_bean_origin_or_bar_name": "Papouasie",
+      "cocoa_percent": 75.0,
+      "rating": 3.0,
+      "first_taste": "complex"
+    },
+    {
+      "ref": 1470,
+      "review_date": 2015,
+      "company": "Vicuna",
+      "country_of_bean_origin": "Bolivia",
+      "specific_bean_origin_or_bar_name": "Palos Blancos",
+      "cocoa_percent": 70.0,
+      "rating": 3.25,
+      "first_taste": "peanut butter"
+    },
+    {
+      "ref": 2186,
+      "review_date": 2018,
+      "company": "Vicuna",
+      "country_of_bean_origin": "Bolivia",
+      "specific_bean_origin_or_bar_name": "Palos Blancos",
+      "cocoa_percent": 70.0,
+      "rating": 2.75,
+      "first_taste": "smokey"
+    }
+  ]
+}

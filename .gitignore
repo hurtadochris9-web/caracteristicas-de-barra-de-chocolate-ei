@@ -1,0 +1,16 @@
+# Original local copy (tracked version is data/raw/chocolate.csv)
+/chocolate.csv
+
+# Local agent skill folder
+.agents/
+
+# Python caches and virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor temp files
+.DS_Store
+Thumbs.db

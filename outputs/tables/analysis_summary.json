@@ -1,0 +1,77 @@
+{
+  "n_total": 2224,
+  "global_rating": {
+    "mean": 3.1986,
+    "median": 3.25,
+    "std": 0.4343,
+    "q1": 3.0,
+    "q3": 3.5,
+    "iqr": 0.5,
+    "min": 1.0,
+    "max": 4.0
+  },
+  "q1_year": {
+    "spearman_rho": 0.0212,
+    "spearman_p": 0.3180088730647825,
+    "pearson_r": 0.0547,
+    "pearson_p": 0.009893281070166557,
+    "kruskal_h": 49.6765,
+    "kruskal_p": 6.916804236683115e-06,
+    "kruskal_eps2": 0.0162
+  },
+  "q2_cocoa": {
+    "cocoa_mean": 71.49,
+    "cocoa_median": 70.0,
+    "spearman_rho": -0.1005,
+    "spearman_p": 2.0695654248795145e-06,
+    "pearson_r": -0.0785,
+    "pearson_p": 0.00021053865912617643,
+    "kruskal_bins_h": 76.7482,
+    "kruskal_bins_p": 4.0143956077932254e-15,
+    "kruskal_bins_eps2": 0.0323
+  },
+  "q2_ingredient_count": {
+    "spearman_rho": -0.0701,
+    "spearman_p": 0.0009433348949236988,
+    "pearson_r": -0.0948,
+    "pearson_p": 7.441929027983374e-06,
+    "kruskal_h": 44.8216,
+    "kruskal_p": 1.5772002008481276e-08,
+    "kruskal_eps2": 0.018
+  },
+  "q3_bean_origin": {
+    "min_n": 20,
+    "k_groups": 23,
+    "n_in_groups": 1868,
+    "kruskal_h": 10.8132,
+    "kruskal_p": 0.9773129782763351,
+    "kruskal_eps2": -0.0061,
+    "blend_vs_single": {
+      "n_blend": 140,
+      "mean_blend": 3.0821,
+      "median_blend": 3.0,
+      "n_single": 2084,
+      "mean_single": 3.2064,
+      "median_single": 3.25,
+      "u_stat": 132455.0,
+      "p_value": 0.06380677366065887,
+      "rank_biserial": -0.092
+    }
+  },
+  "q3_company_location": {
+    "min_n": 20,
+    "k_groups": 20,
+    "n_in_groups": 1978,
+    "kruskal_h": 43.7857,
+    "kruskal_p": 0.001011038043210735,
+    "kruskal_eps2": 0.0127
+  },
+  "q4_tastes": {
+    "min_n": 20,
+    "unique_normalized_tastes": 821,
+    "eligible_tastes_n20": 59,
+    "significant_tastes_holm_005": 29,
+    "taste_count_spearman_rho": -0.0854,
+    "taste_count_spearman_p": 5.518794757814431e-05
+  }
+}
